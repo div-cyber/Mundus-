@@ -32,7 +32,7 @@ export default function TitleScreen({ onEnter }) {
         Enter
       </button>
       {/* genre preview */}
-      <div style={{ marginTop: 44, display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "center", maxWidth: 440 }}>
+      <div className="genre-preview">
         {ALL_GENRES.map((g) => (
           <span
             key={g}

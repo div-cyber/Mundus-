@@ -41,7 +41,7 @@ export default function SetupScreen({
         <p className="label" style={{ color: "rgba(200,180,255,.4)", marginBottom: 14, textAlign: "center" }}>
           Word Genres &nbsp;<span style={{ color: "rgba(130,80,255,.6)", textTransform: "none", letterSpacing: 0 }}>— pick one or more</span>
         </p>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "center" }}>
+        <div className="genre-row">
           {ALL_GENRES.map((g) => {
             const on = genres.includes(g);
             const c = GENRE_COLORS[g];

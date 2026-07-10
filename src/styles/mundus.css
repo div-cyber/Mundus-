@@ -176,6 +176,21 @@ body {
   box-shadow: 0 0 16px rgba(130, 80, 255, .35);
 }
 
+.genre-row,
+.genre-preview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.genre-preview {
+  margin-top: 44px;
+  max-width: 440px;
+}
+
 .divider {
   width: 54px;
   height: 1px;
