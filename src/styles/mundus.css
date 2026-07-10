@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Raleway:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background: #04050e;
+  color: #e8e0ff;
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+@keyframes twinkle {
+  from { opacity: .1 }
+  to { opacity: .95 }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px) }
+  to { opacity: 1; transform: translateY(0) }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+@keyframes flipIn {
+  from { transform: rotateX(-90deg) scale(.8); opacity: 0 }
+  to { transform: rotateX(0) scale(1); opacity: 1 }
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(130, 80, 255, .55) }
+  50% { box-shadow: 0 0 0 22px rgba(130, 80, 255, 0) }
+}
+
+@keyframes pulseRed {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(220, 30, 30, .55) }
+  50% { box-shadow: 0 0 0 22px rgba(220, 30, 30, 0) }
+}
+
+@keyframes glitch {
+  0%, 100% { text-shadow: 2px 0 #f00, -2px 0 #0ff, 0 0 10px #f00 }
+  25% { text-shadow: -3px 0 #f0f, 3px 0 #0f0, 0 0 14px #f0f }
+  50% { text-shadow: 3px 0 #0ff, -3px 0 #f00, 0 0 10px #0ff }
+  75% { text-shadow: -2px 0 #0f0, 2px 0 #f0f, 0 0 14px #0f0 }
+}
+
+.fade-up {
+  animation: fadeUp .5s ease both;
+}
+
+.fade-in {
+  animation: fadeIn .4s ease both;
+}
+
+.flip-in {
+  animation: flipIn .45s cubic-bezier(.25, .46, .45, .94) both;
+}
+
+.btn {
+  background: linear-gradient(135deg, #3a1a7a, #6a20cc);
+  border: 1px solid rgba(160, 100, 255, .45);
+  color: #e8e0ff;
+  padding: 14px 36px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #5020a0, #9040ee);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 34px rgba(120, 60, 255, .55);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-red {
+  background: linear-gradient(135deg, #6a0000, #cc1111);
+  border: 1px solid rgba(255, 60, 60, .45);
+  color: #ffe0e0;
+  padding: 14px 36px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.btn-red:hover {
+  background: linear-gradient(135deg, #990000, #ee2222);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 34px rgba(200, 30, 30, .55);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(200, 180, 255, .28);
+  color: rgba(200, 180, 255, .6);
+  padding: 14px 26px;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.btn-ghost:hover {
+  border-color: rgba(200, 180, 255, .7);
+  color: #e8e0ff;
+}
+
+.card {
+  background: rgba(10, 5, 28, .9);
+  border: 1px solid rgba(130, 80, 255, .2);
+  border-radius: 20px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+
+.numBtn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(130, 80, 255, .4);
+  background: rgba(30, 15, 60, .65);
+  color: #e8e0ff;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all .15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+}
+
+.numBtn:hover {
+  background: rgba(100, 40, 200, .5);
+}
+
+.chip {
+  padding: 9px 15px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-family: 'Raleway', sans-serif;
+  font-size: 12px;
+  letter-spacing: .8px;
+  transition: all .2s;
+  border: 1px solid rgba(130, 80, 255, .25);
+  background: rgba(20, 10, 48, .65);
+  color: rgba(190, 170, 255, .5);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.chip.on {
+  border-color: rgba(160, 100, 255, .8);
+  color: #e8e0ff;
+  box-shadow: 0 0 16px rgba(130, 80, 255, .35);
+}
+
+.divider {
+  width: 54px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(130, 80, 255, .65), transparent);
+  margin: 13px auto;
+}
+
+.label {
+  font-family: 'Raleway', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2.8px;
+  text-transform: uppercase;
+}
